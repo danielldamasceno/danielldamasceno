@@ -20,5 +20,5 @@ Estou em busca de estágio em desenvolvimento backend, análise de dados ou auto
 
 ## Contato
 
-- LinkedIn: (linkedin.com/in/danieldamasceno09/)
+- LinkedIn: [DanielDamasceno](https://www.linkedin.com/in/danieldamasceno09/)
 - E-mail: daniel.ldamasceno09@gmail.com
