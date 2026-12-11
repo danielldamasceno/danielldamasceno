@@ -16,7 +16,7 @@ Estou em busca de estágio em desenvolvimento backend, análise de dados ou auto
 - **[Stella](https://github.com/danielldamasceno/Stella):** jogo 2D narrativo em Java. Fiz o sistema de colisão, o mapa, a renderização e a interface.
 - **Sistema Estudantil:** sistema em Java com PostgreSQL, acesso via JDBC e padrão DAO.
 - **Marketplace de Serviços:** aplicação desktop em Java com interface em Swing.
-- **SIS-Arbo:** sistema de vigilância de arboviroses desenvolvido para a SES-DF, com Python, Django, Vue.js e PostgreSQL. O código não é público.
+- **SIS-Arbo:** sistema de vigilância de arboviroses desenvolvido para a SES-DF, com Python/Django, Vue.js e PostgreSQL. O código não é público.
 
 ## Contato
 
